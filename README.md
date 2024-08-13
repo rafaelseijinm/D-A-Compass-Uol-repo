@@ -25,8 +25,15 @@ Quero aproveitar esta oportunidade para aprender e aplicar meus conhecimentos, b
 
 ## Sprints
 
-1. [Sprint 1](https://vscode.dev/github/rafaelseijinm/D-A-Compass-Uol-repo/blob/main/Sprint%201/README.md)
+1. [Sprint 1](Sprint%201/README.md)
 2. [Sprint 2](Sprint%202/README.md)
 3. [Sprint 3](Sprint%203/README.md)
+4. [Sprint 1](Sprint%204/README.md)
+5. [Sprint 2](Sprint%205/README.md)
+6. [Sprint 3](Sprint%206/README.md)
+7. [Sprint 1](Sprint%207/README.md)
+8. [Sprint 2](Sprint%208/README.md)
+9. [Sprint 3](Sprint%209/README.md)
+10. [Sprint 3](Sprint%210/README.md)
 
 
