@@ -1,5 +1,5 @@
 ## Apresentação
-![55ed159a-8fbe-4f36-abcd-425b059d2326](https://github.com/user-attachments/assets/363e20b6-c6eb-410c-a045-64bae4611d77)
+![55ed159a-8fbe-4f36-abcd-425b059d2326](https://github.com/user-attachments/assets/2ad0a747-b3c2-45b0-9419-e3d1ca792e7d)
 
 Olá, meu nome é Rafael Seiji Nasso Moreira, tenho 29 anos, atualmente estou cursando o 5º termo de Análise e Desenvolvimento de Sistemas no Centro Paula Souza - FATEC Presidente Prudente. 
 
