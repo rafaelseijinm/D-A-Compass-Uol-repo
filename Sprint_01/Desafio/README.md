@@ -1,0 +1,5 @@
+## Passo 1 - Preparação
+Aqui neste passo, entrei na máquina virtual Linux e fiz o download do arquivo dados_de_vendas.csv
+
+Depois, criei o diretório ecommerce utilizando o comando 'mkdir ecommerce'
+![evidencia](Evidências/ev-01.png)
