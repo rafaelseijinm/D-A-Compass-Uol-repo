@@ -10,3 +10,8 @@ Com o diretorio ecommerce criado, fui até a pasta Downloads e copiei o arquivo 
 
 ![ev-02](https://github.com/user-attachments/assets/cf00c5b8-6c17-4736-ad67-5bcccabba877)
 
+## Passo 2 - Desafio
+Para começar o desafio, fui até a pasta ecommerce e criei o arquivo executável processamento_de_vendas.sh utilizando o comando nano, no editor, executei os seguintes comandos para que fossem realizadas todas as tarefas no script
+
+![ev-03](https://github.com/user-attachments/assets/23bef815-17e0-40b3-835c-0abf738a2922)
+![ev-04](https://github.com/user-attachments/assets/986ef32d-3e1d-4edc-8135-91e889b275c4)
