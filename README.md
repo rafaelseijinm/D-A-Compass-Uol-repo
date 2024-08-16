@@ -19,6 +19,7 @@ Algumas das Tecnologias que eu já tive contato:
 - C#
 - Python
 - MySQL
+- blablabla
 
 Quero aproveitar esta oportunidade para aprender e aplicar meus conhecimentos, buscando superar os desafios propostos com excelência.
 
