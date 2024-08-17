@@ -25,15 +25,15 @@ Quero aproveitar esta oportunidade para aprender e aplicar meus conhecimentos, b
 
 ## Sprints
 
-1. [Sprint 1](Sprint_01/README.md)
-2. [Sprint 2](Sprint_02/README.md)
-3. [Sprint 3](Sprint_03/README.md)
-4. [Sprint 4](Sprint_04/README.md)
-5. [Sprint 5](Sprint_05/README.md)
-6. [Sprint 6](Sprint_06/README.md)
-7. [Sprint 7](Sprint_07/README.md)
-8. [Sprint 8](Sprint_08/README.md)
-9. [Sprint 9](Sprint_09/README.md)
-10. [Sprint 10](Sprint_10/README.md)
+1. [Sprint 1](Sprint_01)
+2. [Sprint 2](Sprint_02)
+3. [Sprint 3](Sprint_03)
+4. [Sprint 4](Sprint_04)
+5. [Sprint 5](Sprint_05)
+6. [Sprint 6](Sprint_06)
+7. [Sprint 7](Sprint_07)
+8. [Sprint 8](Sprint_08)
+9. [Sprint 9](Sprint_09)
+10. [Sprint 10](Sprint_10)
 
 
