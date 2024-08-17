@@ -1,0 +1,56 @@
+id, produto, quantidade, preco, data
+155, Detergente Líquido, 5, 6.50, 2024-08-01
+156, Sabão em Pó, 3, 12.80, 2024-08-01
+157, Amaciante de Roupas, 4, 8.90, 2024-08-02
+158, Limpador Multiuso, 6, 9.70, 2024-08-02
+159, Desinfetante, 4, 7.30, 2024-08-03
+160, Água Sanitária, 5, 4.60, 2024-08-03
+161, Esponja de Cozinha, 10, 2.20, 2024-08-04
+162, Panos de Limpeza, 6, 5.00, 2024-08-04
+163, Rodo de Limpeza, 2, 14.50, 2024-08-05
+164, Vassoura, 1, 19.90, 2024-08-05
+165, Pá de Lixo, 3, 8.30, 2024-08-06
+166, Sacos de Lixo, 10, 4.20, 2024-08-06
+167, Sabão em Barra, 6, 3.80, 2024-08-07
+168, Limpador de Vidros, 4, 7.00, 2024-08-07
+169, Desengordurante, 3, 10.50, 2024-08-08
+170, Escova de Limpeza, 5, 11.20, 2024-08-08
+171, Desodorizador de Ambiente, 2, 9.40, 2024-08-09
+172, Panos de Microfibra, 8, 6.00, 2024-08-09
+173, Rodo de Banheiro, 1, 13.90, 2024-08-10
+174, Cera para Móveis, 2, 15.70, 2024-08-10
+175, Removedor de Manchas, 4, 8.20, 2024-08-11
+176, Água de Limpeza, 3, 7.60, 2024-08-11
+177, Limpador de Carpete, 2, 20.00, 2024-08-12
+178, Protetor de Superfícies, 3, 5.70, 2024-08-12
+179, Limpador de Pisos, 4, 6.80, 2024-08-13
+180, Escova de Cabelo, 5, 12.50, 2024-08-13
+181, Escova de Dentes (para limpeza), 2, 3.90, 2024-08-14
+182, Tira Manchas para Tecidos, 3, 11.10, 2024-08-14
+183, Desinfetante para Banheiro, 4, 8.70, 2024-08-15
+184, Sabão Líquido para Roupas, 2, 14.80, 2024-08-15
+185, Condicionador de Tecidos, 3, 7.40, 2024-08-16
+186, Desengordurante para Cozinha, 4, 10.90, 2024-08-16
+187, Escova para Banheiro, 5, 9.30, 2024-08-17
+188, Sabão em Pó para Máquinas, 2, 13.50, 2024-08-17
+189, Limpador de Superfícies, 6, 8.00, 2024-08-18
+190, Solução para Limpeza de Vidros, 3, 6.20, 2024-08-18
+191, Desinfetante de Mãos, 2, 5.90, 2024-08-19
+192, Limpador de Fornos, 4, 7.80, 2024-08-19
+193, Limpador de Estofados, 3, 12.70, 2024-08-20
+194, Pano de Secar Louça, 5, 4.40, 2024-08-20
+195, Limpador de Janelas, 2, 11.90, 2024-08-21
+196, Escova de Polimento, 3, 9.50, 2024-08-21
+197, Removedor de Graxa, 4, 10.20, 2024-08-22
+198, Pulverizador para Limpeza, 5, 8.40, 2024-08-22
+199, Tira-Cabelo de Animais, 2, 13.30, 2024-08-23
+200, Detergente para Louças, 6, 5.60, 2024-08-23
+201, Luvas de Borracha, 10, 4.00, 2024-08-24
+202, Fregona, 1, 15.80, 2024-08-24
+203, Cesto de Roupas, 2, 22.40, 2024-08-25
+204, Suporte para Esponjas, 4, 6.70, 2024-08-25
+205, Escova de Dentes (para limpeza), 3, 2.50, 2024-08-26
+206, Rodo para Pisos, 2, 13.90, 2024-08-26
+207, Panos de Algodão, 6, 4.80, 2024-08-27
+208, Tira-Manchas para Carpetes, 3, 9.20, 2024-08-27
+209, Sabão Líquido para Limpeza Geral, 4, 11.50, 2024-08-28

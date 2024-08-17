@@ -1,0 +1,43 @@
+id, produto, quantidade, preco, data
+210, Cimento Portland, 10, 32.50, 2024-08-01
+211, Areia Grossa, 5, 85.00, 2024-08-01
+212, Brita 1, 5, 90.00, 2024-08-02
+213, Bloco de Concreto, 100, 18.00, 2024-08-02
+214, Tijolo Cerâmico, 200, 65.00, 2024-08-03
+215, Cal, 10, 25.00, 2024-08-03
+216, Revestimento Cerâmico, 20, 90.00, 2024-08-04
+217, Argamassa, 15, 22.00, 2024-08-04
+218, Tubo PVC 100 mm, 10, 15.50, 2024-08-05
+219, Caixa d'Água, 1, 300.00, 2024-08-05
+220, Tinta Acrílica, 5, 150.00, 2024-08-06
+221, Pintura Epóxi, 2, 120.00, 2024-08-06
+222, Chapisco, 10, 27.00, 2024-08-07
+223, Gesso, 15, 35.00, 2024-08-07
+224, Pedra São Tomé, 20, 110.00, 2024-08-08
+225, Tubo de Concreto, 10, 20.00, 2024-08-08
+226, Viga de Madeira, 5, 50.00, 2024-08-09
+227, Telha de Cerâmica, 50, 200.00, 2024-08-09
+228, Fita Isolante, 20, 8.00, 2024-08-10
+229, Cinta de Aço, 10, 35.00, 2024-08-10
+230, Lixa para Madeira, 10, 5.50, 2024-08-11
+231, Parafuso de 3/4, 200, 12.00, 2024-08-11
+232, Dobradiça, 15, 25.00, 2024-08-12
+233, Preço de Aço, 10, 10.00, 2024-08-12
+234, Tela Metálica, 15, 45.00, 2024-08-13
+235, Manta Asfáltica, 5, 250.00, 2024-08-13
+236, Vidro Temperado, 10, 120.00, 2024-08-14
+237, Portas de Madeira, 5, 250.00, 2024-08-14
+238, Jogo de Ferramentas, 2, 120.00, 2024-08-15
+239, Corda de Sisal, 3, 40.00, 2024-08-15
+240, Cabos Elétricos, 10, 70.00, 2024-08-16
+241, Interruptor Simples, 30, 15.00, 2024-08-16
+242, Tomada Dupla, 20, 18.00, 2024-08-17
+243, Arame Galvanizado, 5, 12.00, 2024-08-17
+244, Argamassa Acabamento, 10, 28.00, 2024-08-18
+245, Caixa de Passagem, 10, 25.00, 2024-08-18
+246, Chave de Fenda, 10, 14.00, 2024-08-19
+247, Martelo, 10, 20.00, 2024-08-19
+248, Broca para Concreto, 10, 20.00, 2024-08-20
+249, Cinta para Concreto, 20, 30.00, 2024-08-20
+250, Bico de Jardim, 5, 15.00, 2024-08-21
+251, Mangueira de Jardim, 5, 45.00, 2024-08-21

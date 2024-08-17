@@ -1,0 +1,67 @@
+id, produto, quantidade, preco, data
+89, Arroz Branco, 10, 25.90, 2024-08-01
+90, Feijão Preto, 5, 15.50, 2024-08-01
+91, Macarrão Espaguete, 8, 7.20, 2024-08-02
+92, Óleo de Soja, 3, 11.30, 2024-08-02
+93, Açúcar Cristal, 6, 4.90, 2024-08-03
+94, Café Moído, 2, 19.90, 2024-08-03
+95, Leite Integral, 12, 3.70, 2024-08-04
+96, Queijo Prato, 4, 28.50, 2024-08-04
+97, Manteiga, 3, 12.40, 2024-08-05
+98, Pão Francês, 20, 2.30, 2024-08-05
+99, Presunto, 2, 22.00, 2024-08-06
+100, Maçã, 8, 3.20, 2024-08-06
+101, Banana, 10, 2.50, 2024-08-07
+102, Tomate, 6, 7.80, 2024-08-07
+103, Cebola, 5, 6.00, 2024-08-08
+104, Batata, 12, 5.90, 2024-08-08
+105, Alho, 3, 4.50, 2024-08-09
+106, Frango Congelado, 7, 20.00, 2024-08-09
+107, Carne Moída, 4, 35.90, 2024-08-10
+108, Peito de Frango, 3, 25.70, 2024-08-10
+109, Salsicha, 5, 12.80, 2024-08-11
+110, Leite Condensado, 2, 7.50, 2024-08-11
+111, Creme de Leite, 3, 6.90, 2024-08-12
+112, Maionese, 2, 8.40, 2024-08-12
+113, Ketchup, 4, 9.20, 2024-08-13
+114, Mostarda, 3, 7.10, 2024-08-13
+115, Sal, 6, 1.80, 2024-08-14
+116, Farinha de Trigo, 4, 8.90, 2024-08-14
+117, Fermento em Pó, 2, 2.50, 2024-08-15
+118, Achocolatado, 3, 15.70, 2024-08-15
+119, Suco de Laranja, 5, 12.90, 2024-08-16
+120, Refrigerante, 6, 6.50, 2024-08-16
+121, Bolacha Maria, 8, 4.70, 2024-08-17
+122, Biscoito Recheado, 4, 7.80, 2024-08-17
+123, Chocolate ao Leite, 3, 9.90, 2024-08-18
+124, Gelatina, 5, 3.40, 2024-08-18
+125, Iogurte Natural, 6, 4.00, 2024-08-19
+126, Margarina, 4, 5.60, 2024-08-19
+127, Sopa Instantânea, 10, 2.90, 2024-08-20
+128, Macarrão para Lasanha, 2, 11.20, 2024-08-20
+129, Ervilha em Lata, 3, 8.50, 2024-08-21
+130, Milho em Lata, 4, 7.30, 2024-08-21
+131, Peito de Peru Fatiado, 2, 18.90, 2024-08-22
+132, Presunto de Peito de Frango, 3, 21.00, 2024-08-22
+133, Pão de Forma, 4, 6.60, 2024-08-23
+134, Torrada, 5, 4.30, 2024-08-23
+135, Chá Preto, 3, 10.50, 2024-08-24
+136, Café em Grãos, 2, 25.90, 2024-08-24
+137, Barrinha de Cereal, 6, 3.80, 2024-08-25
+138, Granola, 3, 12.50, 2024-08-25
+139, Mel, 2, 15.00, 2024-08-26
+140, Geleia de Morango, 4, 11.70, 2024-08-26
+141, Creme de Avelã, 2, 18.20, 2024-08-27
+142, Salame, 3, 23.40, 2024-08-27
+143, Bacon, 2, 19.80, 2024-08-28
+144, Picles, 3, 9.10, 2024-08-28
+145, Cerveja, 4, 8.50, 2024-08-29
+146, Vinho Tinto, 2, 45.00, 2024-08-29
+147, Espaguete Instantâneo, 5, 4.20, 2024-08-30
+148, Caldo de Galinha, 6, 3.90, 2024-08-30
+149, Açúcar Mascavo, 4, 10.50, 2024-08-31
+150, Pasta de Dente, 3, 6.20, 2024-08-31
+151, Detergente, 2, 5.50, 2024-09-01
+152, Sabão em Pó, 1, 12.80, 2024-09-01
+153, Amaciante, 2, 7.60, 2024-09-02
+154, Papel Toalha, 3, 9.40, 2024-09-02

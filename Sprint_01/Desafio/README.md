@@ -34,4 +34,4 @@ Hora de executar manualmente o script consolidador_de_processos_de_vendas.sh e v
 
 Com isso, considero o Desafio da Sprint 01 concluido! 
 
-Muito Obrigado.
+Muito Obrigado!
