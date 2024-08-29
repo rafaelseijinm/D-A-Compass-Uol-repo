@@ -5,7 +5,7 @@ Neste passo, baixei o arquivo `concessionaria.zip` enquanto assistia ao vídeo e
 
 Abri o arquivo no SGBD e temos a tabela `tb_locacao`:
 
-![Tabela Locação](C:\Users\ksraf\OneDrive\Área de Trabalho\D&A - CompassUol\Sprint_02\Evidências\tb_locacao.png)
+![tb_locacao](https://github.com/user-attachments/assets/7855901c-238a-4cad-9322-da1d03d853db)
 
 ## Passo 2 - Normalização
 
@@ -19,19 +19,19 @@ Para o processo de normalização, deve-se seguir as 3 formas normais para alcan
 
 Abaixo segue em anexo uma imagem de como ficou o layout das tabelas, o código que foi usado para criá-las, e o desenho no formato relacional do banco de dados Concessionária normalizado:
 
-![Tabelas Normalizadas](C:\Users\ksraf\OneDrive\Área de Trabalho\D&A - CompassUol\Sprint_02\Evidências\tabelas normalizadas.png)
+![tabelas normalizadas](https://github.com/user-attachments/assets/321e377a-19a9-4a43-90e1-3b0bda70c159)
 
-![Relacional Normalizado](C:\Users\ksraf\OneDrive\Área de Trabalho\D&A - CompassUol\Sprint_02\Evidências\Relacional-normalizado.png)
+![Relacional-normalizado](https://github.com/user-attachments/assets/366db90b-ece6-40a4-b772-c7446de4b08b)
 
 ## Passo 3 - Modelo Dimensional baseado no Modelo Relacional
 
 Na modelagem dimensional, criei a `fato_locacoes`, que é ligada a todas as outras tabelas dimensionadas através de chaves estrangeiras, e também possui os fatos numéricos de quantidade (`qtdDiaria`) e valor (`vlrDiaria`) da diária da locação.
 
-![Fato Locacoes](C:\Users\ksraf\OneDrive\Área de Trabalho\D&A - CompassUol\Sprint_02\Evidências\fatos_locacoes.png)
+![fatos_locacoes](https://github.com/user-attachments/assets/0e8e09e9-66d8-4714-807d-31184d4871dc)
 
 Para as tabelas dimensionais, foram criadas quatro views: `dim_clientes`, `dim_carros`, `dim_vendedores`, e `dim_calendario`. As dimensões servem para mostrar todos os detalhes de cada uma das tabelas abordadas.
 
-![Modelo Dimensional](C:\Users\ksraf\OneDrive\Área de Trabalho\D&A - CompassUol\Sprint_02\Evidências\Modelo-dimensional.png)
+![Modelo-dimensional](https://github.com/user-attachments/assets/b382e431-e820-4fde-b06c-97625b2c7468)
 
 Como é possível observar no diagrama, foi utilizado o modelo Star Schema para ilustrar as dimensões das tabelas.
 
