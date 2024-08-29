@@ -17,7 +17,7 @@ Para o processo de normalização, deve-se seguir as 3 formas normais para alcan
 
 - **3NF**: É necessário eliminar as dependências transitivas, ou seja, um atributo não-chave só pode depender de um atributo chave. Por exemplo, na `tb_locacao`, o atributo `estadoVendedor` depende de `nomeVendedor` por não existir um `idVendedor`. Pensando nisso, eliminei quaisquer ocorrências de dependências transitivas com a criação de várias tabelas, todas contendo um ID.
 
-Abaixo segue em anexo uma imagem de como ficou o layout das tabelas, o código que foi usado para criá-las, e o desenho no formato relacional do banco de dados Concessionária normalizado:
+Abaixo segue em anexo uma imagem de como ficou o layout das tabelas e o desenho no formato relacional do banco de dados Concessionária normalizado:
 
 ![tabelas normalizadas](https://github.com/user-attachments/assets/321e377a-19a9-4a43-90e1-3b0bda70c159)
 
