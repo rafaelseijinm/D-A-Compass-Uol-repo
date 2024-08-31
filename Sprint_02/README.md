@@ -18,7 +18,3 @@ teste de credenciamento, e considero que consegui absorver grande parte do conte
 Mesmo já tendo contato com SQL antes, o curso foi de suma importância para relembrar os comandos e obter êxito no desafio, tive um pouco de dificuldade em encontrar uma plataforma para utilizar, 
 mas com ajuda do squad, consegui me estabilizar em uma que ofereceu facilidade ao fazer os desenhos do modelo relacional e dimensional. Nesse desafio contamos com um vídeo explicativo que foi muito
 esclarecedor e nos ajudou bastante no entendimento do que era pra ser feito.
-
-
-
-
