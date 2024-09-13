@@ -5,14 +5,14 @@ Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o
 ## Passo 2 - Desenvolvimento de gráficos e análise de dados.
  Chamei o caminho do arquivo e atribui à variável ´df´ (dataframe), logo depois já executei uma função para eliminar as possíveis duplicatas.
 
- # Gráfico de barras (Top 5 Apps mais instalados)
+ ### Gráfico de barras (Top 5 Apps mais instalados)
  Primeiro eu retirei os caracteres não numéricos e transformei os dados de ['Installs'] em Inteiros, para facilitar a manipulação dos mesmos.
  Elimino os apps com valores nulos, e também os emojis e caracteres especiais dos nomes dos Apps.
  agrego o top 5 em uma variável e em seguida crio o gráfico de barra exibindo os dados. 
  (IMAGEM)
  como é possível ver no resultado, o top 5 é composto por apps que possuem mais de 1.000.000.000 de instalações, sendo assim um número impreciso para o top 5.
 
- # Gráfico de pizza (Distribuição por Categoria)
+ ### Gráfico de pizza (Distribuição por Categoria)
  Comecei juntando a quantidade por categoria em uma variável chamada ´pizza_cat´ e depois montei o gráfico. 
  Por utilizar apenas as categorias, não foi necessário nenhum tratamento nos dados para exibição.
  (IMAGEM)
@@ -20,7 +20,7 @@ Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o
  (IMAGEM)
  Isso nos mostra a importância de se escolher o tipo certo de gráfico para exibir os seus dados, para ter uma análise mais facilitada.
 
- # Calculo em formato de valor (App mais caro) + Calculo de quantidade (Total de Apps +17)
+ ### Calculo em formato de valor (App mais caro) + Calculo de quantidade (Total de Apps +17)
  Para descobrir o App mais caro, comecei por retirar os carácteres não numéricos dos dados contidos em ['Price'] e depois convertendo-o para ´float´.
  Depois de tratados, peguei o valor mais alto com a função .max() e o agreguei à variável, juntamente com o nome do respectivo App.
  Para finalizar foi feita a exibição do nome e valor do App mais caro.
@@ -28,19 +28,19 @@ Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o
  Para o calculo de quantidade foi utilizado a função ´.shape[0]´ para contar o número de Apps no qual o ['Content Rating'] constava 'Mature 17+' e agreguei essa contagem à variável ´mais_17´, depois foi só exibir o calculo total.
  (IMAGEM)
 
- # Calculo em formato de lista (Top 10 Apps com mais Reviews)
+ ### Cálculo em formato de lista (Top 10 Apps com mais Reviews)
  Comecei por transformar os dados de ['Reviews'] em numéricos e depois transformei-os em inteiros. Nessa parte confesso que não entendi muito bem se é mesmo necessário usar a função drop_duplicates mais uma vez para remover as duplicatas dos Apps, mas o fiz, e depois agreguei os 10 Apps com mais números de reviews na variável ´review10´, e ai foi só exibir a coluna ´App´ e a coluna ´Reviews´.
 (IMAGEM)
 
- # Cálculo em fomarto de lista (Top 10 GAMES mais instalados)
+ ### Cálculo em fomarto de lista (Top 10 GAMES mais instalados)
  Muito similar ao anterior, primeiramente eu separei apenas os Apps nas quais a sua Categoria fosse GAME, fiz a remoção de duplicatas e agreguei o top 10 com base no número de instalações à variável ´games10´ e exibi as colunas ´App´ e ´Installs´.
 (IMAGEM)
 
- # Cálculo em formato de valor (App da categoria Shopping com mais Reviews)
+ ### Cálculo em formato de valor (App da categoria Shopping com mais Reviews)
  Assim como o anterior, eu só queria trabalhar com os dados dos Apps da categoria Shopping, então eu primeiramente manipulei os dados para que fossem todos numéricos, e depois separei os Apps da categoria shopping em uma variável chamada ´shopping_apps´, depois para descobrir qual tem mais reviews, usei a função idxmax() que retorna o índice do maior valor apresentado em ['Reviews'], agreguei o resultado à variável ´app_mais_reviews´ e exibi o resultado apontando o Nome do App e a quantidade de Reviews recebidas.
 (IMAGEM)
 
- # Gráficos em linha e em barra horizontal(Top 10 Games mais instalados)
+ ### Gráficos em linha e em barra horizontal(Top 10 Games mais instalados)
  Utilizando o cálculo dos top 10 Apps da categoria GAMES mais instalados, resolvi plotar os resultados em um gráfico de linha e um gráfico em barra horizontal, para uma melhor análise dos dados.
  Utilizando a biblioteca ´Matplotlib´ é possível utilizar de vários tipos de gráficos e diagramas para uma análise mais assertiva dos seus dados.
  Para a sintaxe dos códigos da biblioteca Matplotlib eu utilizei a documentação do site https://matplotlib.org/.
@@ -49,7 +49,7 @@ Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o
  (IMAGEM)
 
 
- # Diagrama de Hastes (Jogos da franquia Angry Birds)
+ ### Diagrama de Hastes (Jogos da franquia Angry Birds)
  Depois de testar vários modelos de gráficos, achei esse bonito e simples, então resolvi usá-lo.
  Também, vi que existiam vários jogos da franquia Angry Birds na lista, e por gostar bastante de games, resolvi basear meu trabalho neles, dessa vez trazendo um calculo um pouco diferente, onde ordena todos os jogos da franquia Angry Birds por sua avaliação ('Rating').
  Comecei separando pelos que contenham 'Angry Birds' no nome, depois removi as duplicatas, ordenei pelo valor de ('Rating'), exibi os resultados em lista e montei o diagrama.
