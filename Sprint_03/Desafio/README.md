@@ -1,9 +1,9 @@
 ## Passo 1 - Preparação
 
-Comecei o desafio baixando o arquivo googleplaystore.csv e instalando as bibliotecas Pandas e Matplotlib utilizando o comando: ´pip install pandas matplotlib´
-Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o Upload do arquivo googleplaystore.csv na plataforma.
+Comecei o desafio baixando o arquivo googleplaystore.csv e instalando as bibliotecas Pandas e Matplotlib utilizando o comando: `pip install pandas matplotlib`
+Utilizei a ferramenta Colab do Google para fazer o código, então fiz o Upload do arquivo googleplaystore.csv na plataforma e dei inicio ao desafio.
 ## Passo 2 - Desenvolvimento de gráficos e análise de dados.
- Chamei o caminho do arquivo e atribui à variável ´df´ (dataframe), logo depois já executei uma função para eliminar as possíveis duplicatas.
+ Chamei o caminho do arquivo e atribui à variável *´df´* (dataframe), logo depois já executei uma função para eliminar as possíveis duplicatas.
 
  ### Gráfico de barras (Top 5 Apps mais instalados)
  Primeiro eu retirei os caracteres não numéricos e transformei os dados de **['Installs']** em Inteiros, para facilitar a manipulação dos mesmos.
@@ -13,7 +13,7 @@ Utilizei a ferramenta Colab do Google para fazer o código, então após fazer o
  Como é possível ver no resultado, o top 5 é composto por apps que possuem mais de 1.000.000.000 de instalações, sendo assim um número impreciso para o top 5.
 
  ### Gráfico de pizza (Distribuição por Categoria)
- Comecei juntando a quantidade por categoria em uma variável chamada `pizza_cat` e depois montei o gráfico. 
+ Comecei juntando a quantidade por categoria em uma variável chamada *'pizza_cat'* e depois montei o gráfico. 
  Por utilizar apenas as categorias, não foi necessário nenhum tratamento nos dados para exibição.
  ![pizza-categoria](https://github.com/user-attachments/assets/ef0da840-8376-4c8b-913f-09d6c6207c97)
  Como é possível observar na imagem, o número de entrada é muito alto e é dificil de enxergar os dados no gráfico de pizza, pensando nisso, fiz também um gráfico de barras com os dados das categorias, onde é possível fazer uma análise mais detalhada dos resultados.
