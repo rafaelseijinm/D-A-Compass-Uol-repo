@@ -12,6 +12,7 @@ Utilizei a ferramenta Colab do Google para fazer o código, então fiz o Upload 
  ![top5-install](https://github.com/user-attachments/assets/183d9dd0-8aa3-41d9-8270-1d3236170851)
  
  Como é possível ver no resultado, o top 5 é composto por apps que possuem mais de 1.000.000.000 de instalações, sendo assim um número impreciso para o top 5.
+ 
 
  ### Gráfico de pizza (Distribuição por Categoria)
  Comecei juntando a quantidade por categoria em uma variável chamada *'pizza_cat'* e depois montei o gráfico. 
@@ -19,6 +20,7 @@ Utilizei a ferramenta Colab do Google para fazer o código, então fiz o Upload 
  ![pizza-categoria](https://github.com/user-attachments/assets/ef0da840-8376-4c8b-913f-09d6c6207c97)
  
  Como é possível observar na imagem, o número de entrada é muito alto e é dificil de enxergar os dados no gráfico de pizza, pensando nisso, fiz também um gráfico de barras com os dados das categorias, onde é possível fazer uma análise mais detalhada dos resultados.
+ 
  ![barra-categoria](https://github.com/user-attachments/assets/8e0f5525-52bc-4b8b-adb3-6188298e6e04)
  
  Isso nos mostra a importância de se escolher o tipo certo de gráfico para exibir os seus dados, para ter uma análise mais facilitada.
