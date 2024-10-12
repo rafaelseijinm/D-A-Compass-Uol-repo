@@ -8,12 +8,12 @@ Depois de algumas tentativas, percebi que seria necessário tratar os dados nova
 Para satisfazer todos os requisitos propostos no desafio, consegui fazer utilizando três consultas, sendo a principal:
 `SELECT s."Regiao Politica", s."Cidade e UF", s."Data Convenio", s."Data Denuncia", s."Numero de Processos", CASE WHEN s."Regiao Politica" = 'Nordeste' THEN 'Alta Prioridade' ELSE 'Normal' END AS prioridade, UPPER(SUBSTRING(s."Cidade e UF", 1, 3)) AS sigla_cidade FROM s3object s WHERE (s."Regiao Politica" = 'Nordeste' AND SUBSTRING(s."Data Convenio", 7, 4) >= '2020') OR (s."Regiao Politica" = 'Norte' AND s."Data Denuncia" IS NOT NULL)`
 A consulta principal retorna os dados de todas as colunas, utiliza o `CASE WHEN` para criar uma nova coluna chamada Prioridade que atribui o valor **Alta Prioridade** para todas as cidades da região **Nordeste**. E também cria a coluna Sigla que contém os três primeiros caracteres da coluna Cidade e UF em caixa alta, atendendo assim três dos requisitos propostos:
-1. Dois operadores lógicos (AND, OR)
-2. Uma função condicional (CASE WHEN)
-3. Duas funções de string (UPPER, SUBSTRING)
+- Dois operadores lógicos (AND, OR)
+- Uma função condicional (CASE WHEN)
+- Duas funções de string (UPPER, SUBSTRING)
 Na segunda consulta, de agregação, foram atendidos dois requisitos:
-1. Duas funções de agregação (COUNT, SUM)
-2. Uma função de conversão (CAST)
+- Duas funções de agregação (COUNT, SUM)
+- Uma função de conversão (CAST)
 `SELECT COUNT(*) AS TotalConvenios, SUM(CAST(s."Numero de Processos" AS INTEGER)) AS TotalProcessos FROM s3object s WHERE (s."Regiao Politica" = 'Sul' AND SUBSTRING(s."Data Convenio", 7, 4) >= '2015') OR (s."Regiao Politica" = 'Sudeste' AND s."Data Denuncia" IS NOT NULL)`
 A consulta retorna a quantidade total de convenios e a soma do número de processos das regiões **Sul** que ocorreram depois de **2015** e da região **Sudeste** onde houve alguma denuncia registrada.
 A terceira consulta seria para o requisito de *função de data*, mas eu não consegui utilizar nenhuma função de data devido as limitações do s3 Select, então consegui manipular um dado do tipo **DATE** utilizando apenas `SUBSTRING`.
