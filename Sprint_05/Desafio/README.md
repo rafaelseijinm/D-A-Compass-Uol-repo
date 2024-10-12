@@ -11,9 +11,11 @@ A consulta principal retorna os dados de todas as colunas, utiliza o `CASE WHEN`
 - Dois operadores lógicos (AND, OR)
 - Uma função condicional (CASE WHEN)
 - Duas funções de string (UPPER, SUBSTRING)
+
 Na segunda consulta, de agregação, foram atendidos dois requisitos:
 - Duas funções de agregação (COUNT, SUM)
 - Uma função de conversão (CAST)
+
 `SELECT COUNT(*) AS TotalConvenios, SUM(CAST(s."Numero de Processos" AS INTEGER)) AS TotalProcessos FROM s3object s WHERE (s."Regiao Politica" = 'Sul' AND SUBSTRING(s."Data Convenio", 7, 4) >= '2015') OR (s."Regiao Politica" = 'Sudeste' AND s."Data Denuncia" IS NOT NULL)`
 A consulta retorna a quantidade total de convenios e a soma do número de processos das regiões **Sul** que ocorreram depois de **2015** e da região **Sudeste** onde houve alguma denuncia registrada.
 A terceira consulta seria para o requisito de *função de data*, mas eu não consegui utilizar nenhuma função de data devido as limitações do s3 Select, então consegui manipular um dado do tipo **DATE** utilizando apenas `SUBSTRING`.
