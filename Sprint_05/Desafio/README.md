@@ -22,7 +22,7 @@ A terceira consulta seria para o requisito de *função de data*, mas eu não co
 `SELECT SUBSTRING(s."Data Convenio", 4, 2) AS MesConvenio, SUBSTRING(s."Data Convenio", 7, 4) AS AnoConvenio FROM s3object s WHERE s."Regiao Politica" = 'Centro-Oeste'`
 Essa query retorna o mês e o ano de todos os convênios feitos na região **Centro-Oeste**.
 
-As imagens da execução dos códigos podem ser encontradas na pasta [Evidências](Sprint_05/Evidências)
+As imagens da execução dos códigos podem ser encontradas na pasta [Evidências](Evidências)
 
 ## Passo 3 - Conclusão
 Durante o desafio com o AWS S3 Select, pude aplicar conhecimentos adquiridos em cursos da AWS e no jogo AWS Cloud Quest. Essa experiência me ensinou a realizar consultas SQL diretamente em arquivos no Amazon S3, economizando tempo e recursos.
