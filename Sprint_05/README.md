@@ -1,0 +1,9 @@
+# Passo 1 - AWS Cloud Quest
+Para o inicio da Sprint 05, tivemos o jogo AWS Cloud Quest, que é uma forma gamificada de aprender os componentes e os funcionamentos da AWS. O jogo tem como propósito fornecer uma experiência prática para que os usuários aprendam a utilizar os principais serviços da AWS. O jogador deve completar desafios baseados em cenários do mundo real, que envolvem desde a configuração até a otimização de soluções em cloud computing, além de colecionar pets que são conseguidos através de um jogo de perguntas e respostas, e também tem a caça de drones que também funciona como um jogo de perguntas e respostas. A conclusão do jogo nos deu uma badge: ![aws-cloud-quest-cloud-practitioner (1)](https://github.com/user-attachments/assets/bf7334f6-bf3f-4f60-8c0c-9eec1c266453)
+
+# Passo 2 - Curso Padrão de preparação para o exame: AWS Certified Cloud Practitioner
+No segundo passo da Sprint 05 tivemos o curso preparatório para o exame da AWS, nele foi possível aprendermos sobre os conceitos básicos da computação em nuvem, segurança e conformidade, tecnologia e serviços em nuvem, cobrança, preços e suporte. E também um detalhamento de como funciona o exame, quais os tipos de perguntas, como se inscrever e um pouco dos detalhes do exame online supervisionado. O curso preparatório nos deu um certificado, que pode ser visto aqui. [Certificados](Certificados)
+
+# Passo 3 - Desafio
+O desafio da sprint consistiu na prática dos recursos da AWS como a consulta de arquivos csv com a ajuda do S3 Select e os Buckets. Pessoalmente eu considerei o desafio um tanto trabalhoso devido às limitações da ferramenta, tanto que não consegui cumprir todos os requisitos com êxito, mas acredito que o desafio serviu para nós começarmos a nos familiarizar com o console da AWS e o seu uso nas tarefas do dia-a-dia.
+

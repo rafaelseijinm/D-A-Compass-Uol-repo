@@ -1,0 +1,1 @@
+SELECT SUBSTRING(s."Data Convenio", 4, 2) AS MesConvenio, SUBSTRING(s."Data Convenio", 7, 4) AS AnoConvenio FROM s3object s WHERE s."Regiao Politica" = 'Centro-Oeste'

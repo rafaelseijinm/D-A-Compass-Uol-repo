@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS TotalConvenios, SUM(CAST(s."Numero de Processos" AS INTEGER)) AS TotalProcessos FROM s3object s WHERE (s."Regiao Politica" = 'Sul' AND SUBSTRING(s."Data Convenio", 7, 4) >= '2015') OR (s."Regiao Politica" = 'Sudeste' AND s."Data Denuncia" IS NOT NULL)
