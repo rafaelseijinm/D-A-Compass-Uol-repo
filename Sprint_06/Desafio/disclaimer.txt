@@ -1,0 +1,5 @@
+Estou tendo dificuldade/bug ao fazer o upload dos arquivos no github.
+
+  O problema aconteceu quando fui tentar fazer o upload do desafio junto com os arquivos csv, que eram muito grandes, que mesmo depois de excluídos, estão presos
+    no meu commit, me impossibilitando de fazer o push final para o github, vou continuar tentando solucionar esse problema, já que a opção de fazer o upload direto através
+      da interface gráfica do github permite apenas o upload de arquivos de no máximo 25MB, por esta razão fui impossíbilitado de fazer o upload do arquivo movies.zip / movies.csv que foi usado na execução do desafio.
