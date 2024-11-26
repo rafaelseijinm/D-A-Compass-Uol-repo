@@ -7,4 +7,4 @@ Os arquivos de desafio podem ser vistos em [Exercícios](/Exercícios/).
 
 # Passo 2 - Desafio
 Para o desafio da Sprint 08, nós fizemos dois JOBS no AWS GLUE para apanhar os dados CSV e JSON das entregas anteriores e transforma-los em PARQUET, para que seja possível
-utilizá-los nas entregas finais do desafio final, mais detalhes da entrega 3 podem ser observados em [Desafio](/Desafio/README.md)
+utilizá-los nas entregas finais do desafio final, mais detalhes da entrega 3 podem ser observados em [Desafio](/Desafio/README.md).
