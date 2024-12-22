@@ -13,6 +13,7 @@ Depois resolvi propor um pequeno exercício ao cliente, onde o mesmo deverá sel
 ![Atividade](../Evidências/atv.png)
 
 Também resolvi analisar a relação entre a popularidade de um filme com a sua nota média, e o resultado nos trouxe que pode ter sim uma certa influência, porém não é algo com 100% de certeza.
+
 ![relacao](../Evidências/relacao-pop-nota.png)
 
 Foi feito também uma métrica básica para ver a quantidade de filmes nacionais que se encaixam nos gêneros propostos para nossa squad (Drama e Romance) lançados a cada ano, é possível notar um enorme aumento no ano de 2023.
